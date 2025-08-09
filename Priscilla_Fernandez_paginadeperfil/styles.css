@@ -1,0 +1,337 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.barra{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f1b7e8;
+    padding: 30px 30px;
+}
+.ubicacion{
+    color: #50022f;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.rutas{
+    color: #50022f;
+    display: flex;
+    gap: 50px;
+    font-size: 18px;
+    font-weight: bolder
+}
+.sesion{
+    position: relative;
+    background-color: #f7f7f7;
+    border-color: #ebadd8;
+    color: #50022f;
+    font-weight: bolder;
+    height: 35px;
+    width: 120px;
+    border-radius: 6%;
+    bottom: 5px;
+}
+
+/* perfil*/
+.fotoperfil{
+    position: relative;
+    background-color: #50022f;
+    width: 950px;
+    margin: 20px;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+}
+
+.nefer{ 
+    position: relative;
+    border-radius: 50%;
+    width: 130px;
+    top: 60px;
+    left: 60px;
+    border: 6px solid #f3f3f3
+}
+.datosdeperfil{
+    position: relative;
+    background-color: #f3f3f3;
+    width: 950px;
+    margin: 20px;
+    height: 330px;
+    bottom: 20px;
+    z-index: -1;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+h1{
+    position: relative;
+    top: 70px;
+    left: 80px;
+}
+p{
+    position: relative;
+    top: 60px;
+    left: 80px;
+    
+}
+p2{
+    position: relative;
+    top: 60px;
+    left: 80px;
+}
+.biografia{
+    position: relative;
+    top: 80px;
+    left: 80px;
+    margin-right: 120px;
+}
+.editar{
+    position: relative;
+    top: 110px;
+    left: 80px;
+    background-color: #f3f3f3;
+    color: #000000;
+    border-color: #f3f3f3;
+    width: 90px;
+    height: 30px;
+}
+
+/* educacion descripciion */
+
+.estudios{
+    position: relative;
+    background-color: #f3f3f3;
+    width: 950px;
+    margin: 20px;
+    height: 280px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius:30px ;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    bottom: 20px;
+}
+
+h2{
+    position: relative;
+    top: 40px;
+    left: 80px;
+    font-weight: bolder;
+}
+
+/*solicitudes*/
+
+.solicitudes{
+    position: relative;
+    background-color: #f3f3f3;
+    display: flex;
+    width: 600px;
+    left: 1200px;
+    bottom: 883px;
+    height: 350px;
+    border-radius: 20px;
+    border: 4px solid #f1f1f8;
+}
+h3{
+    color: #350224;
+    position: relative;
+    left: 40px ;
+    font-weight: bolder;
+    font-size: 25px;
+
+}
+.fotosoli{
+    position: relative;
+    right: 210px;
+    top: 70px;
+}
+
+.gato1{ 
+    position: relative;
+    width: 60px;
+    height: 77px;
+    border-radius: 30%;
+    border: 2px solid #350224;
+    
+}
+.gato2{
+    position: relative;
+    width: 60px;
+    height: 77px ;
+    border-radius: 30%;
+    top: 90px;
+    right: 65px;
+    border: 2px solid #350224;
+}
+.gato3 {
+    position:relative;
+    width: 60px;
+    height: 77px;
+    border-radius: 30%;
+    top: 190px;
+    right: 132px;
+    border: 2px solid #350224;
+}
+.infosoli{
+    position: relative;
+    left: 50px;
+    font-size: 20px;
+    bottom: 137px;
+}
+.texto{
+    color: #240118;
+    margin-bottom: 68px;
+    font-weight:bolder;
+}
+/* solicitudes aceptar o rechazar*/
+
+.bloque1{
+    position: relative;
+    right: 95px;
+    top: 100px;
+    
+}
+.aceptar{
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    width: 40px;
+    height: 40px;
+}
+.rechazar{
+    position: relative;
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 350%;
+    background-color: #f3f3f3;
+    left: 10px;
+    width: 40px;
+    height: 40px;
+}
+
+.bloque2{
+    position: relative;
+    right: 95px;
+    top: 156px;
+    
+}
+.aceptar2{
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    width: 40px;
+    height: 40px;
+}
+.rechazar2{
+    position: relative;
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    left: 10px;
+    width: 40px;
+    height: 40px;
+}
+.bloque3{
+    position: relative;
+    right: 95px;
+    top: 218px;
+    
+}
+.aceptar3{
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    width: 40px;
+    height: 40px;
+}
+.rechazar3{
+    position: relative;
+    border: 2px solid #240118;
+    color: #240118;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    left: 10px;
+    width: 40px;
+    height: 40px;
+}
+
+
+/*amigos*/
+
+.amigos{
+    position: relative;
+    background-color: #f3f3f3;
+    display: flex;
+    width: 600px;
+    left: 1200px;
+    bottom: 870px;
+    height: 485px;
+    border-radius: 20px;
+    border: 4px solid #f1f1f8;
+}
+h4{
+    position: relative;
+    color: #240118;
+    left: 60px;
+    font-size: 25px;
+    font-weight: bolder;
+    
+}
+.gato4{
+    position: relative;
+    width: 60px;
+    height: 65px;
+    border: 2px solid #e6aece;
+    border-radius: 40px;
+    right: 173px;
+    top: 100px;
+}
+.gato5{
+    position: relative;
+    width: 60px;
+    height: 65px;
+    border: 2px solid #e6aece;
+    border-radius: 40px;
+    right: 240px;
+    top: 190px;
+}
+.gato6{
+    position: relative;
+    width: 60px;
+    height: 65px;
+    border: 2px solid #e6aece;
+    border-radius: 40px;
+    right: 306px ;
+    top: 280px;
+}
+.gato7{
+    position: relative;
+    width: 60px;
+    height: 65px;
+    border: 2px solid #e6aece;
+    border-radius: 40px;
+    right: 374px;
+    top: 370px;
+}
+.datoamigo{
+    position: relative;
+    right: 430px;
+    top: 45px;
+    
+    
+}
+.texto1{
+    position:relative;
+    color: #350224;
+    margin-bottom: 68px;
+    font-weight: bolder;   
+    font-size: 20px;
+    
+}
